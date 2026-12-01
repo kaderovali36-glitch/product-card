@@ -1,3 +1,4 @@
+import { comments } from './comments.js';
 const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const result = numbers.filter((number) => number > 5);
 
@@ -12,8 +13,6 @@ function reverseArray(numbers, cars) {
     console.log(numbers, cars);
 }
 reverseArray(numbers, cars);
-
-import { comments } from './comments.js';
 
 const emailsWithCom = comments.filter((comment) => { return comment.email.endsWith('.com'); });
 console.log(emailsWithCom)
