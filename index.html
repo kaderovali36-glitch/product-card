@@ -1,4 +1,3 @@
-</html>
 <!DOCTYPE html>
 <html lang="ru">
 
@@ -11,104 +10,40 @@
 
 <body>
   <h1 class="title">Выбери свой продукт</h1>
+
   <div class="bottons">
-    <button id="color-change-button"> сменить цвет карточки </button>
-    <button id="each-color-change-button"> сменить цвет всех карточек </button>
-    <button id="open-google"> перейти в google </button>
-    <button class="multicolor-button"> кнопка-антистресс</button>
+    <button id="color-change-button">сменить цвет карточки</button>
+    <button id="each-color-change-button">сменить цвет всех карточек</button>
+    <button id="open-google">перейти в google</button>
+    <button class="multicolor-button">кнопка-антистресс</button>
   </div>
+
+
   <div class="product-cards">
 
-    <div class="product-card">
-      <img class="product-card__image" src="images/mousse.png" alt="товар увлажняющий мусс" width="290">
-      <h3 class="product-card__skin-type">для нормальной кожи</h3>
-      <h2 class="product-card__name">увлажняющий мусс</h2>
-      <p class="product-card__description">Глубоко увлажняют кожу лица, оставляя её мягкой и гладкой.</p>
-      <span class="product-card__compound-title">состав:</span>
-      <ul class="product-card__compound-list">
-        <li class="product-card__compound-item">активные натуральные комплексы</li>
-        <li class="product-card__compound-item">витамины С, А, РР, В и Е</li>
-        <li class="product-card__compound-item">солнцезащитные компоненты</li>
-      </ul>
-      <div class="price">
-        <b class="price__label">Цена:</b>
-        <span class="price__value">2 750 &#8381;</span>
-      </div>
-    </div>
+    <template class="product-card__template">
+      <div class="product-card">
+        <img class="product-card__image" src="" alt="" width="290">
+        <h3 class="product-card__skin-type"></h3>
+        <h2 class="product-card__name"></h2>
+        <p class="product-card__description"></p>
 
-    <div class="product-card">
-      <img class="product-card__image" src="images/mask.png" alt="товар увлажняющая маска" width="290">
-      <h3 class="product-card__skin-type">для нормальной кожи</h3>
-      <h2 class="product-card__name">увлажняющая маска</h2>
-      <p class="product-card__description">способствует удержанию влаги в верхних слоях кожи</p>
-      <span class="product-card__compound-title">состав:</span>
-      <ul class="product-card__compound-list">
-        <li class="product-card__compound-item">воски</li>
-        <li class="product-card__compound-item">минералы</li>
-        <li class="product-card__compound-item">масла</li>
-      </ul>
-      <div class="price">
-        <b class="price__label">Цена:</b>
-        <span class="price__value">3 500 &#8381;</span>
-      </div>
-    </div>
+        <span class="product-card__compound-title">состав:</span>
+        <ul class="product-card__compound-list"></ul>
 
-    <div class="product-card">
-      <img class="product-card__image" src="images/gel.png" alt="товар гель для умывания" width="290">
-      <h3 class="product-card__skin-type">для нормальной кожи</h3>
-      <h2 class="product-card__name">гель для умывания</h2>
-      <p class="product-card__description">интенсивно очищает, не повреждает защитный барьер кожи</p>
-      <span class="product-card__compound-title">состав:</span>
-      <ul class="product-card__compound-list">
-        <li class="product-card__compound-item">минералы</li>
-        <li class="product-card__compound-item">витамины С, А, РР, В и Е</li>
-        <li class="product-card__compound-item">солнцезащитные компоненты</li>
-      </ul>
-      <div class="price">
-        <b class="price__label">Цена:</b>
-        <span class="price__value">1 650 &#8381;</span>
+        <div class="price">
+          <b class="price__label">Цена:</b>
+          <span class="price__value"></span>
+        </div>
       </div>
-    </div>
-
-    <div class="product-card">
-      <img class="product-card__image" src="images/set-1.png" alt="Подарочный набор №1" width="290">
-      <h3 class="product-card__skin-type">для нормальной кожи</h3>
-      <h2 class="product-card__name">Подарочный набор №1</h2>
-      <p class="product-card__description">набор, состоящий из увлажняющего крема и маски</p>
-      <span class="product-card__compound-title">состав:</span>
-      <ul class="product-card__compound-list">
-        <li class="product-card__compound-item">воски</li>
-        <li class="product-card__compound-item">минералы</li>
-        <li class="product-card__compound-item">масла</li>
-      </ul>
-      <div class="price">
-        <b class="price__label">Цена:</b>
-        <span class="price__value">4 750 &#8381;</span>
-      </div>
-    </div>
-    <div class="product-card">
-      <img class="product-card__image" src="images/set-5.png" alt="Подарочный набор №5" width="290">
-      <h3 class="product-card__skin-type">для нормальной кожи</h3>
-      <h2 class="product-card__name">Подарочный набор №5</h2>
-      <p class="product-card__description">Весь набор средств Invisible symphony: крем, маска, мусс и гель для умывания.
-      </p>
-      <span class="product-card__compound-title">состав:</span>
-      <ul class="product-card__compound-list">
-        <li class="product-card__compound-item">воски</li>
-        <li class="product-card__compound-item">минералы</li>
-        <li class="product-card__compound-item">масла</li>
-      </ul>
-      <div class="price"></div></div>
-        <b class="price__label">Цена:</b>
-        <span class="price__value">7 520 &#8381;</span>
-      </div>
-    </div>
-
+    </template>
   </div>
+
   <script src="homework-8.js"></script>
   <script src="homework-7.js"></script>
   <script src="main.js"></script>
-   <script  type="module" src="homework-9.js"></script>
+  <script type="module" src="homework-9.js"></script>
+  <script type="module" src="homework-10.js"></script>
 </body>
 
 </html>

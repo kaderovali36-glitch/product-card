@@ -32,3 +32,4 @@ const multicolorButton = document.querySelector('.multicolor-button');
 multicolorButton.addEventListener('click', () => {
   multicolorButton.classList.toggle('multicolor-button--blue');
 });
+
